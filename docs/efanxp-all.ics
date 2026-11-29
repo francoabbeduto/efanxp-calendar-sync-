@@ -9,71 +9,54 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:📅 Turnê Dominguinho
-DTSTART;TZID=America/Bahia:20261128T190000
-DTEND;TZID=America/Bahia:20261128T210000
-DTSTAMP:20261129T150113Z
-UID:venue_scraper_bahia_scraped_8_turn-dominguinho@efanxp.com
-DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
- 🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
- r_bahia_scraped_8_turn-dominguinho\n🔄 Última actualización: 2026-11-2
- 9 15:01 UTC
-LAST-MODIFIED:20261129T150105Z
-STATUS:CONFIRMED
-X-EFANXP-CLUB:bahia
-X-EFANXP-SOURCE:venue_scraper
-X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_8_turn-dominguinho
-X-EFANXP-TYPE:other
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Bahia x Atlético MG
 DTSTART;TZID=America/Bahia:20261202T213000
 DTEND;TZID=America/Bahia:20261202T233000
-DTSTAMP:20261129T150113Z
-UID:venue_scraper_bahia_scraped_9_bahia-x-atl-tico-mg@efanxp.com
+DTSTAMP:20261129T234144Z
+UID:venue_scraper_bahia_scraped_8_bahia-x-atl-tico-mg@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: Campeonato Brasileiro\n👥
   Cliente: Bahia\n🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID inte
- rno: venue_scraper_bahia_scraped_9_bahia-x-atl-tico-mg\n🔄 Última actua
- lización: 2026-11-29 15:01 UTC
-LAST-MODIFIED:20261129T150105Z
+ rno: venue_scraper_bahia_scraped_8_bahia-x-atl-tico-mg\n🔄 Última actua
+ lización: 2026-11-29 23:41 UTC
+LAST-MODIFIED:20261129T234136Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
-X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_9_bahia-x-atl-tico-mg
+X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_8_bahia-x-atl-tico-mg
 X-EFANXP-TYPE:match_home
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📅 Liniker | Bye Bye Caju
 DTSTART;TZID=America/Bahia:20261218T170000
 DTEND;TZID=America/Bahia:20261218T190000
-DTSTAMP:20261129T150113Z
-UID:venue_scraper_bahia_scraped_10_liniker-bye-bye-caju@efanxp.com
+DTSTAMP:20261129T234144Z
+UID:venue_scraper_bahia_scraped_9_liniker-bye-bye-caju@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
- r_bahia_scraped_10_liniker-bye-bye-caju\n🔄 Última actualización: 2026
- -11-29 15:01 UTC
-LAST-MODIFIED:20261129T150105Z
+ r_bahia_scraped_9_liniker-bye-bye-caju\n🔄 Última actualización: 2026-
+ 11-29 23:41 UTC
+LAST-MODIFIED:20261129T234136Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
-X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_10_liniker-bye-bye-caju
+X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_9_liniker-bye-bye-caju
 X-EFANXP-TYPE:other
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📅 O Maior Encontro do Samba
 DTSTART;TZID=America/Bahia:20261219T160000
 DTEND;TZID=America/Bahia:20261219T180000
-DTSTAMP:20261129T150113Z
-UID:venue_scraper_bahia_scraped_11_o-maior-encontro-do-samba@efanxp.com
+DTSTAMP:20261129T234144Z
+UID:venue_scraper_bahia_scraped_10_o-maior-encontro-do-samba@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
- r_bahia_scraped_11_o-maior-encontro-do-samba\n🔄 Última actualización:
-  2026-11-29 15:01 UTC
-LAST-MODIFIED:20261129T150113Z
+ r_bahia_scraped_10_o-maior-encontro-do-samba\n🔄 Última actualización:
+  2026-11-29 23:41 UTC
+LAST-MODIFIED:20261129T234144Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
-X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_11_o-maior-encontro-do-samb
+X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_10_o-maior-encontro-do-samb
  a
 X-EFANXP-TYPE:other
 END:VEVENT
