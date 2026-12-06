@@ -12,13 +12,13 @@ BEGIN:VEVENT
 SUMMARY:📅 Liniker | Bye Bye Caju
 DTSTART;TZID=America/Bahia:20261218T170000
 DTEND;TZID=America/Bahia:20261218T190000
-DTSTAMP:20261206T054308Z
+DTSTAMP:20261206T151238Z
 UID:venue_scraper_bahia_scraped_8_liniker-bye-bye-caju@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
  r_bahia_scraped_8_liniker-bye-bye-caju\n🔄 Última actualización: 2026-
- 12-06 05:43 UTC
-LAST-MODIFIED:20261206T054259Z
+ 12-06 15:12 UTC
+LAST-MODIFIED:20261206T151230Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
@@ -29,13 +29,13 @@ BEGIN:VEVENT
 SUMMARY:📅 O Maior Encontro do Samba
 DTSTART;TZID=America/Bahia:20261219T160000
 DTEND;TZID=America/Bahia:20261219T180000
-DTSTAMP:20261206T054308Z
+DTSTAMP:20261206T151238Z
 UID:venue_scraper_bahia_scraped_9_o-maior-encontro-do-samba@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
  r_bahia_scraped_9_o-maior-encontro-do-samba\n🔄 Última actualización: 
- 2026-12-06 05:43 UTC
-LAST-MODIFIED:20261206T054259Z
+ 2026-12-06 15:12 UTC
+LAST-MODIFIED:20261206T151230Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
@@ -46,13 +46,13 @@ BEGIN:VEVENT
 SUMMARY:📅 Shakira
 DTSTART;TZID=America/Bahia:20270106T190000
 DTEND;TZID=America/Bahia:20270106T210000
-DTSTAMP:20261206T054308Z
+DTSTAMP:20261206T151238Z
 UID:venue_scraper_bahia_scraped_10_shakira@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
- r_bahia_scraped_10_shakira\n🔄 Última actualización: 2026-12-06 05:43 
+ r_bahia_scraped_10_shakira\n🔄 Última actualización: 2026-12-06 15:12 
  UTC
-LAST-MODIFIED:20261206T054308Z
+LAST-MODIFIED:20261206T151238Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
