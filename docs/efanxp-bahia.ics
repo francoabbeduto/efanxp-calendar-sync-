@@ -12,13 +12,13 @@ BEGIN:VEVENT
 SUMMARY:📅 Liniker | Bye Bye Caju
 DTSTART;TZID=America/Bahia:20261218T170000
 DTEND;TZID=America/Bahia:20261218T190000
-DTSTAMP:20261209T031217Z
+DTSTAMP:20261209T195645Z
 UID:venue_scraper_bahia_scraped_8_liniker-bye-bye-caju@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
  r_bahia_scraped_8_liniker-bye-bye-caju\n🔄 Última actualización: 2026-
- 12-09 03:12 UTC
-LAST-MODIFIED:20261209T031208Z
+ 12-09 19:56 UTC
+LAST-MODIFIED:20261209T195637Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
@@ -29,13 +29,13 @@ BEGIN:VEVENT
 SUMMARY:📅 O Maior Encontro do Samba
 DTSTART;TZID=America/Bahia:20261219T160000
 DTEND;TZID=America/Bahia:20261219T180000
-DTSTAMP:20261209T031217Z
+DTSTAMP:20261209T195645Z
 UID:venue_scraper_bahia_scraped_9_o-maior-encontro-do-samba@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
  r_bahia_scraped_9_o-maior-encontro-do-samba\n🔄 Última actualización: 
- 2026-12-09 03:12 UTC
-LAST-MODIFIED:20261209T031208Z
+ 2026-12-09 19:56 UTC
+LAST-MODIFIED:20261209T195637Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
@@ -46,17 +46,34 @@ BEGIN:VEVENT
 SUMMARY:📅 Shakira
 DTSTART;TZID=America/Bahia:20270106T190000
 DTEND;TZID=America/Bahia:20270106T210000
-DTSTAMP:20261209T031217Z
+DTSTAMP:20261209T195645Z
 UID:venue_scraper_bahia_scraped_10_shakira@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
- r_bahia_scraped_10_shakira\n🔄 Última actualización: 2026-12-09 03:12 
+ r_bahia_scraped_10_shakira\n🔄 Última actualización: 2026-12-09 19:56 
  UTC
-LAST-MODIFIED:20261209T031217Z
+LAST-MODIFIED:20261209T195637Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
 X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_10_shakira
+X-EFANXP-TYPE:other
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 Turnê Entretempos
+DTSTART;TZID=America/Bahia:20271120T190000
+DTEND;TZID=America/Bahia:20271120T210000
+DTSTAMP:20261209T195645Z
+UID:venue_scraper_bahia_scraped_11_turn-entretempos@efanxp.com
+DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
+ 🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
+ r_bahia_scraped_11_turn-entretempos\n🔄 Última actualización: 2026-12-
+ 09 19:56 UTC
+LAST-MODIFIED:20261209T195645Z
+STATUS:CONFIRMED
+X-EFANXP-CLUB:bahia
+X-EFANXP-SOURCE:venue_scraper
+X-EFANXP-SOURCE-ID:venue_scraper_bahia_scraped_11_turn-entretempos
 X-EFANXP-TYPE:other
 END:VEVENT
 END:VCALENDAR
