@@ -12,13 +12,13 @@ BEGIN:VEVENT
 SUMMARY:📅 Shakira
 DTSTART;TZID=America/Bahia:20270106T190000
 DTEND;TZID=America/Bahia:20270106T210000
-DTSTAMP:20261222T063252Z
+DTSTAMP:20261222T184446Z
 UID:venue_scraper_bahia_scraped_8_shakira@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
- r_bahia_scraped_8_shakira\n🔄 Última actualización: 2026-12-22 06:32 U
+ r_bahia_scraped_8_shakira\n🔄 Última actualización: 2026-12-22 18:44 U
  TC
-LAST-MODIFIED:20261222T063244Z
+LAST-MODIFIED:20261222T184438Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
@@ -29,13 +29,13 @@ BEGIN:VEVENT
 SUMMARY:📅 Turnê Entretempos
 DTSTART;TZID=America/Bahia:20271120T190000
 DTEND;TZID=America/Bahia:20271120T210000
-DTSTAMP:20261222T063252Z
+DTSTAMP:20261222T184446Z
 UID:venue_scraper_bahia_scraped_9_turn-entretempos@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
  r_bahia_scraped_9_turn-entretempos\n🔄 Última actualización: 2026-12-2
- 2 06:32 UTC
-LAST-MODIFIED:20261222T063252Z
+ 2 18:44 UTC
+LAST-MODIFIED:20261222T184446Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
