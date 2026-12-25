@@ -12,13 +12,13 @@ BEGIN:VEVENT
 SUMMARY:📅 Shakira
 DTSTART;TZID=America/Bahia:20270106T190000
 DTEND;TZID=America/Bahia:20270106T210000
-DTSTAMP:20261224T222928Z
+DTSTAMP:20261225T043358Z
 UID:venue_scraper_bahia_scraped_8_shakira@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
- r_bahia_scraped_8_shakira\n🔄 Última actualización: 2026-12-24 22:29 U
+ r_bahia_scraped_8_shakira\n🔄 Última actualización: 2026-12-25 04:33 U
  TC
-LAST-MODIFIED:20261224T222920Z
+LAST-MODIFIED:20261225T043350Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
@@ -29,13 +29,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Bahia x SSA Futebol Clube
 DTSTART;TZID=America/Bahia:20270110T160000
 DTEND;TZID=America/Bahia:20270110T180000
-DTSTAMP:20261224T222928Z
+DTSTAMP:20261225T043358Z
 UID:venue_scraper_bahia_scraped_9_bahia-x-ssa-futebol-clube@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: Campeonato Baiano\n👥 Cli
  ente: Bahia\n🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno:
   venue_scraper_bahia_scraped_9_bahia-x-ssa-futebol-clube\n🔄 Última act
- ualización: 2026-12-24 22:29 UTC
-LAST-MODIFIED:20261224T222920Z
+ ualización: 2026-12-25 04:33 UTC
+LAST-MODIFIED:20261225T043350Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
@@ -46,13 +46,13 @@ BEGIN:VEVENT
 SUMMARY:📅 Turnê Entretempos
 DTSTART;TZID=America/Bahia:20271120T190000
 DTEND;TZID=America/Bahia:20271120T210000
-DTSTAMP:20261224T222928Z
+DTSTAMP:20261225T043358Z
 UID:venue_scraper_bahia_scraped_10_turn-entretempos@efanxp.com
 DESCRIPTION:🏟 Venue: N/D\n🏆 Competencia: N/D\n👥 Cliente: Bahia\n
  🌐 País: N/D\n📡 Fuente: venue_scraper\n🆔 ID interno: venue_scrape
  r_bahia_scraped_10_turn-entretempos\n🔄 Última actualización: 2026-12-
- 24 22:29 UTC
-LAST-MODIFIED:20261224T222928Z
+ 25 04:33 UTC
+LAST-MODIFIED:20261225T043358Z
 STATUS:CONFIRMED
 X-EFANXP-CLUB:bahia
 X-EFANXP-SOURCE:venue_scraper
